@@ -1,0 +1,83 @@
+/* Page container */
+.page-container {
+  padding: 24px;
+  font-family: "Roboto", Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Title */
+.page-title {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #202124;
+}
+
+/* Table wrapper */
+.table-wrapper {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(60,64,67,0.15);
+  overflow-x: auto;
+}
+
+/* Table */
+.google-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header */
+.google-table thead {
+  background-color: #f1f3f4;
+}
+
+.google-table th {
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #5f6368;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Body cells */
+.google-table td {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #202124;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Row hover */
+.google-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Action buttons */
+.action-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #1a73e8;
+  color: #ffffff;
+}
+
+.delete-btn {
+  background-color: #d93025;
+  color: #ffffff;
+  margin-left: 8px;
+}
+
+/* Empty state */
+.empty-text {
+  text-align: center;
+  padding: 20px;
+  color: #5f6368;
+  font-size: 14px;
+}

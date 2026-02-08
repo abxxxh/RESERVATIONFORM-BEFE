@@ -1,0 +1,49 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;              /* Google standard */
+  padding: 0 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;  /* subtle line */
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: 500;          /* not bold */
+  color: #202124;            /* Google text color */
+  cursor: pointer;
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #5f6368;            /* Google gray */
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 4px;
+  border-radius: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+/* Hover */
+.nav-links a:hover {
+  background-color: #f1f3f4;
+  color: #202124;
+}
+
+/* Active */
+.nav-links a.active {
+  color: #1a73e8;            /* Google blue */
+}
+.header__logo img {
+  height: 32px;                 /* Google-sized logo */
+  object-fit: contain;
+  cursor: pointer;
+}

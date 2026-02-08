@@ -1,0 +1,107 @@
+.home-container {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+}
+
+/* Form card */
+.form-container {
+  background-color: #ffffff;
+  padding: 32px;
+  width: 360px;
+  border-radius: 8px;
+  border: 1px solid #dadce0;
+}
+
+/* Input wrapper */
+.form-group {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+/* Input */
+.form-group input {
+  width: 100%;
+  padding: 14px 12px;
+  font-size: 14px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  outline: none;
+  background: none;
+}
+
+/* Focus */
+.form-group input:focus {
+  border-color: #1a73e8;
+}
+
+/* Label */
+.form-group label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  color: #5f6368;
+  font-size: 14px;
+  background-color: #fff;
+  padding: 0 4px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: 0.2s ease;
+}
+
+/* Floating label effect */
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label {
+  top: -6px;
+  font-size: 12px;
+  color: #1a73e8;
+}
+
+/* Button */
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #1a73e8;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #1669c1;
+}
+.error-text {
+  font-size: 12px;
+  color: #d93025; /* Google red */
+  margin-top: 4px;
+}
+.submit-btn:disabled {
+  background-color: #c2dbff;
+  cursor: not-allowed;
+}
+/* Logo */
+.logoform {
+  display: block;
+  width: 120px;          /* Google-sized, not big */
+  margin: 0 auto 24px;  /* center + spacing below */
+  object-fit: contain;
+}
+.logoform {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
